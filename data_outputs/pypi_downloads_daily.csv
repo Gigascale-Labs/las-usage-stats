@@ -1,5 +1,4 @@
 package,date,downloads
-langgraph,2026-06-07,1238633
 langgraph,2026-06-08,2323192
 langgraph,2026-06-09,2331133
 langgraph,2026-06-10,2417649
@@ -180,7 +179,7 @@ langgraph,2026-12-01,2507476
 langgraph,2026-12-02,2583455
 langgraph,2026-12-03,2508595
 langgraph,2026-12-04,2419747
-crewai,2026-06-07,330430
+langgraph,2026-12-05,1351155
 crewai,2026-06-08,434413
 crewai,2026-06-09,354070
 crewai,2026-06-10,368643
@@ -361,7 +360,7 @@ crewai,2026-12-01,86842
 crewai,2026-12-02,86991
 crewai,2026-12-03,86873
 crewai,2026-12-04,89318
-agent-framework,2026-06-07,36375
+crewai,2026-12-05,76154
 agent-framework,2026-06-08,43146
 agent-framework,2026-06-09,48747
 agent-framework,2026-06-10,48010
@@ -542,3 +541,4 @@ agent-framework,2026-12-01,6205
 agent-framework,2026-12-02,6375
 agent-framework,2026-12-03,6446
 agent-framework,2026-12-04,6627
+agent-framework,2026-12-05,2346
